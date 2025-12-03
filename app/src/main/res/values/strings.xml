@@ -1,0 +1,59 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Ridayin</string>
+
+    <!-- Authentication -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="invalid_email">Please enter a valid email</string>
+    <string name="password_too_short">Password must be at least 6 characters</string>
+
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="phone">Phone Number</string>
+    <string name="register">Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="passwords_dont_match">Passwords don\'t match</string>
+
+    <!-- Role Selection -->
+    <string name="select_role">Select Your Role</string>
+    <string name="client">Client</string>
+    <string name="admin">Administrator</string>
+    <string name="client_description">Browse and book costumes</string>
+    <string name="admin_description">Manage costumes and reservations</string>
+    <string name="btn_continue">Continue</string>
+
+    <!-- Client Home -->
+    <string name="client_home">Ridayin</string>
+    <string name="search_costumes">Search costumes...</string>
+    <string name="all">All</string>
+    <string name="costumes">Costumes</string>
+    <string name="caftans">Caftans</string>
+    <string name="vocation">Vocation</string>
+    <string name="children">Children</string>
+    <string name="price_per_day">%s€/day</string>
+    <string name="available">Available</string>
+    <string name="not_available">Not Available</string>
+
+    <!-- Admin Dashboard -->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="total_costumes">Total Costumes</string>
+    <string name="total_reservations">Total Reservations</string>
+    <string name="active_clients">Active Clients</string>
+    <string name="my_costumes">My Costumes</string>
+    <string name="add_new_costume">Add New Costume</string>
+    <string name="reservations">Reservations</string>
+    <string name="manage_costumes">Manage Costumes</string>
+    <string name="view_reservations">View Reservations</string>
+    <string name="add_costume">Add Costume</string>
+
+    <!-- Costume Management -->
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="costume_deleted">Costume deleted</string>
+    <string name="changes_saved">Changes saved successfully</string>
+</resources>
